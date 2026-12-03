@@ -1,0 +1,101 @@
+id_producto,codigo_barras,nombre_producto,unidad_medida,precio_original,id_categoria
+1,775012300001,Leche Entera Gloria 1L,Unidad,4.8,1
+2,775012300002,Yogurt Griego Tottus 500g,Unidad,8.5,11
+3,775012300003,Pan Molde Blanco Tottus 500g,Unidad,6.2,17
+4,775012300004,Pollo Entero con Menudencia,Kg,9.8,3
+5,775012300005,Manzana Delicia Importada,Kg,5.5,5
+6,775012300006,Queso Edam Molde Tottus,Kg,32.9,10
+7,775012300007,Jamón del País San Fernando,Kg,42.0,6
+8,775012300008,Arroz Súper Extra Tottus 5kg,Unidad,21.5,7
+9,775012300009,Filete de Merluza Fresco,Kg,18.5,4
+10,775012300010,Plátano de Seda Seleccionado,Kg,3.8,5
+11,775012300011,Mantequilla con Sal Gloria 200g,Unidad,7.9,35
+12,775012300012,Queso Fresco Andino Tottus,Kg,24.5,37
+13,775012300013,Pan Baguette Tradicional,Unidad,2.5,2
+14,775012300014,Pan Ciabatta Tottus x 6 un,Unidad,4.2,2
+15,775012300015,Pechuga de Pollo Deshuesada,Kg,18.9,3
+16,775012300016,Carne Molida de Res Especial,Kg,26.5,86
+17,775012300017,Lomo Fino de Res,Kg,58.0,26
+18,775012300018,Chuleta de Cerdo Fresca,Kg,17.5,27
+19,775012300019,Trucha Entera Eviscerada,Kg,22.0,4
+20,775012300020,Chorizo Antuchero San Fernando,Kg,28.9,29
+21,775012300021,Salchicha Huacho Especial,Kg,21.0,6
+22,775012300022,Naranja de Jugo Fresh,Kg,2.9,24
+23,775012300023,Mandarina Satsuma,Kg,4.5,24
+24,775012300024,Papaya Criolla,Kg,3.2,5
+25,775012300025,Piña Golden Dulce,Kg,4.8,5
+26,775012300026,Fresa Criolla Seleccionada,Kg,8.9,5
+27,775012300027,Uva Red Globe,Kg,9.5,5
+28,775012300028,Tomate Katia para Ensalada,Kg,3.5,21
+29,775012300029,Cebolla Roja Seleccionada,Kg,2.8,23
+30,775012300030,Papa Canchán malla 2kg,Unidad,5.9,23
+31,775012300031,Papa Amarilla Tumbay,Kg,4.9,23
+32,775012300032,Zanahoria Criolla,Kg,2.2,21
+33,775012300033,Pollo Rosticero Caliente,Unidad,24.9,18
+34,775012300034,Empanada de Carne Tottus,Unidad,4.5,57
+35,775012300035,Pastel de Acelga Personal,Unidad,6.5,84
+36,775012300036,Pizza Mozzarella Familiar,Unidad,19.9,56
+37,775012300037,Jugo de Naranja 1L Prensado,Unidad,9.9,96
+38,775012300038,Yogurt Batido Fresa 1kg,Unidad,6.5,11
+39,775012300039,Crema de Leche Gloria 200ml,Unidad,4.9,36
+40,775012300040,Queso Gouda Tajado 200g,Unidad,11.5,10
+41,775012300041,Jamón Inglés Braedt 200g,Unidad,13.9,30
+42,775012300042,Tocino Ahumado en Lonjas,Unidad,12.8,6
+43,775012300043,Pescado Bonito Entero,Kg,11.5,4
+44,775012300044,Pote de Ceviche Mixto 300g,Unidad,15.0,63
+45,775012300045,Causa Rellena de Pollo 400g,Unidad,8.5,8
+46,775012300046,Arroz Chaufa de Pollo Pote,Unidad,9.9,8
+47,775012300047,Tallarín Verde con Sábana,Unidad,14.5,8
+48,775012300048,Lasagna de Carne Personal,Unidad,12.9,39
+49,775012300049,Sopa Criolla Envasada 500ml,Unidad,7.5,59
+50,775012300050,Ensalada César con Pollo,Unidad,11.9,19
+51,775012300051,Sándwich Triple Clásico,Unidad,5.5,20
+52,775012300052,Croissant de Jamón y Queso,Unidad,6.0,20
+53,775012300053,Torta Helada Porción,Unidad,5.9,16
+54,775012300054,Pie de Limón Personal,Unidad,6.8,16
+55,775012300055,Tres Leches Vaso 200g,Unidad,4.9,12
+56,775012300056,Mazamorra Morada Pote,Unidad,3.8,93
+57,775012300057,Arroz con Leche Pote,Unidad,3.8,93
+58,775012300058,Crema Volteada Porción,Unidad,5.2,12
+59,775012300059,Helado DOnofrio Peziduri 1L,Unidad,16.5,15
+60,775012300060,Hielo Gourmet Bolsa 3kg,Unidad,5.5,74
+61,775012300061,Hamburguesa de Res x 4 un,Unidad,14.2,69
+62,775012300062,Milanesa de Pollo Empanada,Kg,21.9,70
+63,775012300063,Nuggets de Pollo Bolsa 500g,Unidad,13.5,14
+64,775012300064,Papas Pre-fritas Bolsa 1kg,Unidad,10.9,73
+65,775012300065,Verduras Mixtas Congeladas,Unidad,8.2,72
+66,775012300066,Champiñones Frescos 200g,Unidad,6.9,49
+67,775012300067,Choclo Desgranado 500g,Unidad,5.5,21
+68,775012300068,Palta Fuerte Seleccionada,Kg,10.5,5
+69,775012300069,Limón Sutil Primera,Kg,4.2,24
+70,775012300070,Ajo Pelado Pote 200g,Unidad,4.5,25
+71,775012300071,Huevos Pardos Calibre L x 15,Unidad,10.8,47
+72,775012300072,Aceituna Negra Botija 500g,Unidad,9.9,48
+73,775012300073,Queso Ricotta Tottus 250g,Unidad,8.2,91
+74,775012300074,Tofu Fresco Natural 300g,Unidad,7.5,61
+75,775012300075,Hamburguesa Vegana Soya,Unidad,15.9,60
+76,775012300076,Bebida de Almendras 1L,Unidad,10.5,44
+77,775012300077,Kombucha Té Verde 350ml,Unidad,8.9,64
+78,775012300078,Agua de Coco Natural 500ml,Unidad,6.2,97
+79,775012300079,Tequeños de Queso x 12 un,Unidad,11.9,57
+80,775012300080,Salchipapa Lista Calentar,Unidad,8.9,8
+81,775012300081,Brocheta de Pollo Marinada,Kg,23.5,87
+82,775012300082,Enrollado de Carne y Jamón,Kg,29.9,88
+83,775012300083,Mollejitas Marinadas 500g,Unidad,7.8,68
+84,775012300084,Chinchulines Preparados,Kg,18.5,28
+85,775012300085,Alitas Búfalo Listas 400g,Unidad,16.9,18
+86,775012300086,Costillar de Cerdo BBQ,Kg,34.5,27
+87,775012300087,Choripán en Pan Baguette,Unidad,7.5,20
+88,775012300088,Tamal Criollo de Pollo,Unidad,3.5,8
+89,775012300089,Humita Dulce Tradicional,Unidad,3.5,8
+90,775012300090,Pollo Broaster Porción x 2,Unidad,11.5,18
+91,775012300091,Pescado Frito con Yuca,Unidad,13.9,62
+92,775012300092,Chicharrón de Cerdo Pote,Kg,45.0,8
+93,775012300093,Camote Frito Pote 200g,Unidad,4.5,8
+94,775012300094,Salsa Huancaína Pote 250g,Unidad,5.9,40
+95,775012300095,Salsa Ocopa Pote 250g,Unidad,5.9,40
+96,775012300096,Crema de Rocoto Pote 250g,Unidad,5.5,40
+97,775012300097,Masa Wonton Paquete 300g,Unidad,6.2,42
+98,775012300098,Masa Pascualina 2 discos,Unidad,7.8,42
+99,775012300099,Gelatina Fresa Vaso 200g,Unidad,2.2,94
+100,7750123000100,Flan de Vainilla Vaso 200g,Unidad,2.8,95

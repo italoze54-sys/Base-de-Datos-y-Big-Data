@@ -1,0 +1,101 @@
+id_beneficiario,tipo_beneficiario,nombre_institucion,ruc_o_codigo_midis,representante,telefono,distrito
+1,Olla Comun,Olla Común Santa Rosa,MIDIS-0001,Maria Elena Moyano,987654321,Carabayllo
+2,Comedor Popular,Comedor Virgen del Carmen,MIDIS-0002,Rosa Luz Camacho,987654322,San Juan de Lurigancho
+3,Bodega Aliada MYPE,Bodega Don Pepe,10104587961,José Olaya,987654323,Comas
+4,Olla Comun,Olla Común Los Amigos,MIDIS-0004,Ana Jara,987654324,Villa María del Triunfo
+5,Comedor Popular,Comedor San Martin de Porres,MIDIS-0005,Carlos Castillo,987654325,Ate Vitarte
+6,Menú Popular,Restaurante El Buen Sabor,20512345671,Pedro Flores,987654326,Los Olivos
+7,Olla Comun,Olla Común La Esperanza,MIDIS-0007,Lucía Méndez,987654327,Puente Piedra
+8,Comedor Popular,Comedor Señor de los Milagros,MIDIS-0008,Juana Alarcón,987654328,San Martin de Porres
+9,Bodega Aliada MYPE,Minimarket La Esquina,10458796321,Roberto Gómez,987654329,Independencia
+10,Olla Comun,Olla Común Mujeres Unidas,MIDIS-0010,Carmen Torres,987654330,Villa El Salvador
+11,Comedor Popular,Comedor Santa Rosa de Lima,MIDIS-0011,Teresa Quispe,987654331,Chorrillos
+12,Menú Popular,Restaurante Mi Tradición,20547896321,Alberto Sánchez,987654332,San Juan de Miraflores
+13,Bodega Aliada MYPE,Bodega San Francisco,10789654123,Francisco Ramos,987654333,Rimac
+14,Olla Comun,Olla Común Fe y Esperanza,MIDIS-0014,Gladys Huamán,987654334,Lurigancho Chosica
+15,Comedor Popular,Comedor San Judas Tadeo,MIDIS-0015,Margarita Soto,987654335,El Agustino
+16,Olla Comun,Olla Común Corazón de Jesús,MIDIS-0016,Silvia Paredes,987654336,Santa Anita
+17,Bodega Aliada MYPE,Minimarket San José,10258963147,José Vargas,987654337,Cercado de Lima
+18,Comedor Popular,Comedor Micaela Bastidas,MIDIS-0018,Isabel Condori,987654338,Cieneguilla
+19,Menú Popular,Menú Doña Rosa,20632514789,Rosa Palacios,987654339,La Victoria
+20,Olla Comun,Olla Común Bendición de Dios,MIDIS-0020,Sonia Mamani,987654340,Pachacámac
+21,Comedor Popular,Comedor San Pedro,MIDIS-0021,Patricia Vega,987654341,Lurín
+22,Bodega Aliada MYPE,Bodega El Baratón,10369852147,Luis Mendoza,987654342,Breña
+23,Olla Comun,Olla Común Caminando Juntos,MIDIS-0023,Norma Aguilar,987654343,Ventanilla
+24,Comedor Popular,Comedor Maria Auxiliadora,MIDIS-0024,Elena Castro,987654344,Bellavista
+25,Menú Popular,Restaurante Don Lucho,20123654987,Luis Espinoza,987654345,Callao
+26,Olla Comun,Olla Común Unida del Norte,MIDIS-0026,Bertha Morales,987654346,Ancón
+27,Bodega Aliada MYPE,Minimarket El Sol,10852963741,Jorge Guerrero,987654347,San Miguel
+28,Comedor Popular,Comedor San Antonio,MIDIS-0028,Dora Delgado,987654348,Surquillo
+29,Olla Comun,Olla Común Valle Sagrado,MIDIS-0029,Verónica Cruz,987654349,San Bartolo
+30,Menú Popular,Restaurante Sabor Peruano,20456987123,Manuel Benítez,987654350,Lince
+31,Comedor Popular,Comedor Niños del Futuro,MIDIS-0031,Alicia Ríos,987654351,Comas
+32,Bodega Aliada MYPE,Bodega La Confianza,10963852741,Carlos Navarro,987654352,Los Olivos
+33,Olla Comun,Olla Común Los Cedros,MIDIS-0033,Yolanda Silva,987654353,Carabayllo
+34,Comedor Popular,Comedor Madre Teresa,MIDIS-0034,Beatriz Rojas,987654354,Puente Piedra
+35,Menú Popular,Restaurante El Encuentro,20789654123,Fernando Dávila,987654355,San Martin de Porres
+36,Olla Comun,Olla Común Sol Naciente,MIDIS-0036,Inés Gutiérrez,987654356,San Juan de Lurigancho
+37,Bodega Aliada MYPE,Minimarket Central,10147258369,Víctor Toledo,987654357,Independencia
+38,Comedor Popular,Comedor San Juan Bautista,MIDIS-0038,Clara Núñez,987654358,Ate Vitarte
+39,Olla Comun,Olla Común Luz y Vida,MIDIS-0039,Esther Cárdenas,987654359,Santa Anita
+40,Menú Popular,Restaurante Sazón Criolla,20369258147,Hugo Valenzuela,987654360,El Agustino
+41,Comedor Popular,Comedor San Lucas,MIDIS-0041,Olga Peralta,987654361,Villa El Salvador
+42,Bodega Aliada MYPE,Bodega Mi Chorrillos,10258147369,Raúl Medina,987654362,Chorrillos
+43,Olla Comun,Olla Común Las Garzas,MIDIS-0043,Pilar Campos,987654363,Villa María del Triunfo
+44,Comedor Popular,Comedor La Paz,MIDIS-0044,Hilda Cabrera,987654364,San Juan de Miraflores
+45,Menú Popular,Restaurante El Norteño,20147852369,César Romero,987654365,La Victoria
+46,Olla Comun,Olla Común Nuevo Amanecer,MIDIS-0046,Mónica Fuentes,987654366,Rímac
+47,Bodega Aliada MYPE,Minimarket Los Amigos,10369147258,Enrique Salazar,987654367,Cercado de Lima
+48,Comedor Popular,Comedor Divino Niño,MIDIS-0048,Nancy Acosta,987654368,Lurigancho Chosica
+49,Olla Comun,Olla Común San Cayetano,MIDIS-0049,Irma Ponce,987654369,Chaclacayo
+50,Menú Popular,Restaurante Don Marino,20258369147,Mario Bravo,987654370,Callao
+51,Comedor Popular,Comedor Sagrada Familia,MIDIS-0051,Cecilia Marín,987654371,Bellavista
+52,Bodega Aliada MYPE,Bodega La Unión,10147369258,Gonzalo Vera,987654372,Ventanilla
+53,Olla Comun,Olla Común Los Pinos,MIDIS-0053,Julia Solís,987654373,Pachacámac
+54,Comedor Popular,Comedor Cristo Redentor,MIDIS-0054,Rosario Vidal,987654374,Lurín
+55,Menú Popular,Restaurante La Cabaña,20369147258,Daniel Gallegos,987654375,Cieneguilla
+56,Olla Comun,Olla Común El Mirador,MIDIS-0056,Francisca Meza,987654376,Comas
+57,Bodega Aliada MYPE,Minimarket Express,10258369147,Arturo Ortiz,987654377,Los Olivos
+58,Comedor Popular,Comedor San Felipe,MIDIS-0058,Miriam Coronel,987654378,Carabayllo
+59,Olla Comun,Olla Común San Gabriel,MIDIS-0059,Luisa Pacheco,987654379,Puente Piedra
+60,Menú Popular,Restaurante El Ranchito,20147369258,Oscar Miranda,987654380,San Martin de Porres
+61,Comedor Popular,Comedor San Cristóbal,MIDIS-0061,Lorena Rivas,987654381,San Juan de Lurigancho
+62,Bodega Aliada MYPE,Bodega San Jorge,10369258147,Jaime Paredes,987654382,Independencia
+63,Olla Comun,Olla Común Las Praderas,MIDIS-0063,Juana Farfán,987654383,Ate Vitarte
+64,Comedor Popular,Comedor Virgen de Cocharcas,MIDIS-0064,Antonia Loayza,987654384,Santa Anita
+65,Menú Popular,Restaurante Don Pepe,20258147369,Gaston Acurio,987654385,El Agustino
+66,Olla Comun,Olla Común Vista Alegre,MIDIS-0066,Marlene Chumpitaz,987654386,Villa El Salvador
+67,Bodega Aliada MYPE,Minimarket Sur,10147852369,Walter Espino,987654387,Villa María del Triunfo
+68,Comedor Popular,Comedor San Rafael,MIDIS-0068,Sara Bustamante,987654388,San Juan de Miraflores
+69,Olla Comun,Olla Común Los Olivos Alta,MIDIS-0069,Consuelo Zambrano,987654389,Chorrillos
+70,Menú Popular,Restaurante La Tia Maria,20369852147,Maria Parado,987654390,La Victoria
+71,Comedor Popular,Comedor San Martin B,MIDIS-0071,Vicenta Ugarte,987654391,Rimac
+72,Bodega Aliada MYPE,Bodega El Progreso,10258963741,Guillermo Tell,987654392,Cercado de Lima
+73,Olla Comun,Olla Común Cerro Candela,MIDIS-0073,Teodora Enríquez,987654393,San Martin de Porres
+74,Comedor Popular,Comedor Santa Rosa B,MIDIS-0074,Nélida Vilca,987654394,Comas
+75,Menú Popular,Restaurante Mi Barranco,20147258369,Renato Cisneros,987654395,Carabayllo
+76,Olla Comun,Olla Común El Progreso,MIDIS-0076,Fabiola Yáñez,987654396,Puente Piedra
+77,Bodega Aliada MYPE,Minimarket San Luis,10369147369,Sandro Baylón,987654397,San Juan de Lurigancho
+78,Comedor Popular,Comedor Virgen de las Mercedes,MIDIS-0078,Adelaida Carrillo,987654398,Ate Vitarte
+79,Olla Comun,Olla Común Las Palmeras,MIDIS-0079,Nelly Arriola,987654399,Santa Anita
+80,Menú Popular,Restaurante El Pez De Oro,20258258147,Javier Heraud,987654400,Callao
+81,Comedor Popular,Comedor San Bernardo,MIDIS-0081,Elvia Barrientos,987654401,Bellavista
+82,Bodega Aliada MYPE,Bodega Mi Carmen,10147147258,Hernán Cortés,987654402,Ventanilla
+83,Olla Comun,Olla Común Rinconada,MIDIS-0083,Nora Beltrán,987654403,Villa El Salvador
+84,Comedor Popular,Comedor Santa Elena,MIDIS-0084,Paulina Garay,987654404,Villa María del Triunfo
+85,Menú Popular,Restaurante Sabor y Arte,20369369147,Efraín Aguilar,987654405,San Juan de Miraflores
+86,Olla Comun,Olla Común San José,MIDIS-0086,Zoila Aurora,987654406,Chorrillos
+87,Bodega Aliada MYPE,Minimarket Los Sauces,10258258369,Claudio Pizarro,987654407,La Victoria
+88,Comedor Popular,Comedor San Lorenzo,MIDIS-0088,Gisela Valcárcel,987654408,Rímac
+89,Olla Comun,Olla Común Nueva Vida,MIDIS-0089,Magaly Medina,987654409,Cercado de Lima
+90,Menú Popular,Restaurante Costa Verde,20147147369,Jefferson Farfán,987654410,San Miguel
+91,Comedor Popular,Comedor San Jerónimo,MIDIS-0091,Paolo Guerrero,987654411,Surquillo
+92,Bodega Aliada MYPE,Bodega Las Gemelas,10369369258,Edison Flores,987654412,Lince
+93,Olla Comun,Olla Común Los Pinos B,MIDIS-0093,Gianluca Lapadula,987654413,Breña
+94,Comedor Popular,Comedor San Francisco,MIDIS-0094,André Carrillo,987654414,Pueblo Libre
+95,Menú Popular,Restaurante El Trujillano,20258258369,Christian Cueva,987654415,Magdalena
+96,Olla Comun,Olla Común Alto Perú,MIDIS-0096,Yoshimar Yotún,987654416,Miraflores
+97,Bodega Aliada MYPE,Minimarket La Villa,10147147147,Renato Tapia,987654417,Barranco
+98,Comedor Popular,Comedor San Agustín,MIDIS-0098,Luis Advíncula,987654418,La Molina
+99,Olla Comun,Olla Común La Paz B,MIDIS-0099,Carlos Zambrano,987654419,Ate Vitarte
+100,Menú Popular,Restaurante El Paisa,20369369369,Pedro Gallese,987654420,Santa Anita

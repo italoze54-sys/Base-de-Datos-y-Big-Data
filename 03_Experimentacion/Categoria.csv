@@ -1,0 +1,101 @@
+id_categoria,nombre_categoria,dias_alerta_merma
+1,Lácteos y Frescos,3
+2,Panadería y Pastelería,2
+3,Carnes y Aves,2
+4,Pescados y Mariscos,1
+5,Frutas y Verduras,2
+6,Embutidos y Fiambres,5
+7,Abarrotes Básico,15
+8,Comida Preparada,1
+9,Bebidas y Jugos,7
+10,Quesos y Madurados,4
+11,Yogur y Descremados,3
+12,Postres Refrigerados,2
+13,Congelados de Mar,10
+14,Congelados Cárnicos,10
+15,Helados y Hielo,15
+16,Pastelería Fina,2
+17,Panadería Envasada,4
+18,Pollo Rosticero y Calientes,1
+19,Ensaladas Envasadas,1
+20,Sándwiches y Snacks Frescos,1
+21,Verduras Seleccionadas,2
+22,Frutas Orgánicas,2
+23,Tubérculos y Raíces,5
+24,Cítricos y Exóticos,4
+25,Hierbas y Aromáticas,2
+26,Carne de Res Premium,2
+27,Carne de Cerdo,3
+28,Corderos y Otros,3
+29,Embutidos Parrilleros,4
+30,Fiambres Tajados,3
+31,Pescado Blanco Fresco,1
+32,Mariscos Limpios,1
+33,Ahumados y Salazones,6
+34,Lácteos Bebibles,3
+35,Mantequillas y Margarinas,8
+36,Crema de Leche y Sueros,4
+37,Quesos Frescos y Andinos,3
+38,Quesos Importados,6
+39,Comida Lista Gourmet,1
+40,Salsas y Aliños Frescos,3
+41,Pastas Frescas,3
+42,Masas y Pastas Hojaldres,4
+43,Jugos Naturales Pasteurizados,3
+44,Bebidas Vegetales (Almendra/Soya),5
+45,Refrescos en Garrafa,4
+46,Cervezas Artesanales Frescas,12
+47,Huevo de Gallina,7
+48,Aceitunas y Encurtidos,10
+49,Champiñones y Hongos Frescos,2
+50,Frutos Secos a Granel,12
+51,Mermeladas Artesanales,15
+52,Miel y Siropes,20
+53,Chocolatería de Vitrina,5
+54,Snacks Horneados,8
+55,Galletas de Pastelería,4
+56,Pizzas Refrigeradas,2
+57,Empanadas y Bocaditos,1
+58,Guisos Envasados,1
+59,Sopas y Caldos Frescos,1
+60,Sustitutos Cárnicos (Veganos),3
+61,Tofu y Soya Fresca,3
+62,Comida Marina Preparada,1
+63,Ceviches y Typos Marine,1
+64,Bebidas Fermentadas (Kombucha),6
+65,Yogur Probiótico,4
+66,Leche Especializada (Sin Lactosa),4
+67,Manjarblanco y Dulces,10
+68,Cárnicos Marinados,2
+69,Hamburguesas Frescas,2
+70,Milanesas Empanadas,2
+71,Pulpa de Fruta Congelada,12
+72,Verduras Congeladas,12
+73,Pre-fritas Congeladas (Papas),15
+74,Hielo Alimentario,20
+75,Tortas Cumpleaños,2
+76,Bocaditos Salados Fiestas,1
+77,Bocaditos Dulces Fiestas,1
+78,Panes Especiales (Masa Madre),2
+79,Panes Dulces Tradicionales,2
+80,Turrones y Dulces de Estación,8
+81,Frutas Secas Deshidratadas,12
+82,Semillas Seleccionadas,15
+83,Salsas para Pasta Frescas,3
+84,Pastel de Acelga y tartas,1
+85,Pollo Desmenuzado Envasado,1
+86,Carne Molida Fresca,1
+87,Brochetas Listas,2
+88,Enrollados de Pollo/Carne,2
+89,Mariscos Precocidos,2
+90,Pescado Salado Tradicional,8
+91,Queso Untable y Cream Cheese,5
+92,Manjar de Tarro y Toppings,15
+93,Postres Tradicionales (Mazamorra),1
+94,Gelatinas Preparadas,2
+95,Flanes y Pudines Frescos,2
+96,Jugos Prensados en Frío,2
+97,Agua de Coco Natural,3
+98,Bebidas Rehidratantes Frescas,7
+99,Sándwiches Mixtos Sellados,1
+100,Wrap y Rollos Envasados,1
