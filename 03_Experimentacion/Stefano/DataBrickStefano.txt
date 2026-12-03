@@ -1,0 +1,48 @@
+import time
+from pyspark.sql import functions as F
+from pyspark.sql.types import IntegerType, DoubleType, DateType
+
+
+N_FILAS_P2 = 50000000
+
+print(f"[PRUEBA 2] Generando {N_FILAS_P2:,} registros con columnas filtradas...")
+
+
+df_base_p2 = spark.range(1, N_FILAS_P2 + 1)
+
+
+df_lote_opt = df_base_p2.select(
+    F.col("id").alias("id_lote"),
+    (F.rand() * 50 + 1).cast(IntegerType()).alias("id_producto"),
+    (F.rand() * 20 + 1).cast(IntegerType()).alias("id_sede"),
+    F.round(F.rand() * 50.0 + 1.0, 2).alias("cantidad_disponible"),
+    F.round(F.rand() * 20.0 + 1.0, 2).alias("precio_rescate")
+)
+
+tiempos_ms_p2 = []
+INTENTOS_P2 = 2
+
+for intento in range(1, INTENTOS_P2 + 1):
+    t0 = time.perf_counter()
+    
+    df_lote_opt.write.format("delta").mode("overwrite").saveAsTable("dm_lote_merma_optimizada")
+    
+    t1 = time.perf_counter()
+    ms = (t1 - t0) * 1000
+    tiempos_ms_p2.append(ms)
+    print(f"[Prueba 2] Repetición {intento}: {ms:.2f} ms ({ms/1000.0:.3f} s)")
+
+promedio_ms_p2 = sum(tiempos_ms_p2) / len(tiempos_ms_p2)
+throughput_p2 = N_FILAS_P2 / (promedio_ms_p2 / 1000.0)
+
+cuadre_p2 = spark.table("dm_lote_merma_optimizada").agg(
+    F.count("*").alias("Total_Filas"),
+    F.round(F.sum("cantidad_disponible"), 2).alias("Total_Cantidad")
+).collect()[0]
+
+print("-" * 60)
+print(f"=== RESULTADOS PRUEBA 2 (OPTIMIZADA) ===")
+print(f"ESCALA EVALUADA: {N_FILAS_P2:,} registros")
+print(f"Tiempo Promedio: {promedio_ms_p2:.2f} ms ({promedio_ms_p2/1000.0:.3f} s)")
+print(f"Throughput:      {throughput_p2:,.2f} filas/segundo")
+print(f"Reconciliación:  {cuadre_p2['Total_Filas']:,} filas | {cuadre_p2['Total_Cantidad']:,.2f} unidades disponibles")
