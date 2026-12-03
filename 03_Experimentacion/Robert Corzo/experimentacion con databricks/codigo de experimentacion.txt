@@ -1,0 +1,41 @@
+import time
+from pyspark.sql import functions as F
+
+# Base de referencia (tu medición actual: 0.8942 s / 894.19 ms)
+t_base = 0.8942
+
+# 1. Prueba con proyección de columnas (select) + Broadcast Join
+t0 = time.perf_counter()
+df_izq_opt = dfRescate.select(
+    "id_pedido", "id_beneficiario", "id_sede", "costo_total", "estado_pedido"
+)
+df_der_opt = dfDet_Rescate.select(
+    "id_pedido", "id_detalle", "id_lote", "cantidad_solicitada", "subtotal"
+)
+
+df_join_bcast = df_izq_opt.join(
+    F.broadcast(df_der_opt), on="id_pedido", how="inner"
+)
+filas_bcast = df_join_bcast.count()
+t_bcast = time.perf_counter() - t0
+print(
+    f"[Select + Broadcast] Filas: {filas_bcast} | Tiempo: {t_bcast:.4f} s"
+    f" ({t_bcast*1000:.2f} ms)"
+)
+
+# 2. Prueba con Broadcast + ajuste de particiones de shuffle (ej. 4 particiones)
+prev_partitions = spark.conf.get("spark.sql.shuffle.partitions")
+spark.conf.set("spark.sql.shuffle.partitions", "4")
+
+t0 = time.perf_counter()
+df_join_part = df_izq_opt.join(
+    F.broadcast(df_der_opt), on="id_pedido", how="inner"
+)
+filas_part = df_join_part.count()
+t_part = time.perf_counter() - t0
+
+spark.conf.set("spark.sql.shuffle.partitions", prev_partitions)
+print(
+    f"[Select + Broadcast + 4 part.] Filas: {filas_part} | Tiempo: {t_part:.4f}"
+    f" s ({t_part*1000:.2f} ms)"
+)

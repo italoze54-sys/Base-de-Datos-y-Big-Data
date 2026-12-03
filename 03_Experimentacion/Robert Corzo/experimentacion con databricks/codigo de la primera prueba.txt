@@ -1,0 +1,11 @@
+import time
+
+t0 = time.perf_counter()
+
+df_pedido_detalle = dfRescate.join(dfDet_Rescate, on="id_pedido", how="inner")
+total_filas = df_pedido_detalle.count()
+
+tiempo_seg = time.perf_counter() - t0
+print(
+    f"Filas: {total_filas} | Tiempo: {tiempo_seg:.4f} s ({tiempo_seg * 1000:.2f} ms)"
+)
